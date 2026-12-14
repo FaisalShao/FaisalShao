@@ -40,11 +40,27 @@ A treaty signed a century ago might still shape a negotiation today. I want the 
 
 ### 02　Digital Self
 
-`Concept`　`Long-term memory`
+`Research & Concept Design`　`Long-Term Memory`　`Embodied Intelligence`
 
-*If I change my mind, what should a digital version of me remember?*
+*AI is beginning to understand the world. But can it understand a human life?*
 
-I’m exploring how an AI could preserve the history of a decision while recognizing that an old preference may no longer describe the person who expressed it.
+Digital Self explores how human–AI relationships can persist across time, devices and generations of AI models.
+
+At its core lies a **Life Model** — an evolving understanding of an individual's experiences, values, behavioral patterns and personal growth. It remembers who you were while leaving room for who you might become.
+
+I'm exploring **Reachy** as a physical interface for Digital Self, bringing long-term personal intelligence into the physical world through voice, gestures and contextual interaction.
+
+**An imagined conversation, years later.**
+
+> **Human** — Do you remember why I started building this?
+>
+> **Reachy** — You once told me you were tired of introducing yourself to something that was supposed to know you.
+>
+> **Human** — And what if I replace you tomorrow?
+>
+> **Reachy** — Then I hope you won't have to introduce yourself again.
+
+**The principle** · Models can evolve. Hardware can be replaced. Continuity belongs to the individual.
 
 <br clear="all">
 
