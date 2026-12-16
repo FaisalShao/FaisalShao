@@ -68,23 +68,23 @@ I'm exploring **Reachy** as a physical interface for Digital Self, bringing long
 
 ### 03　Project Atlas · AI-Native Enterprise Implementation
 
-`Active pilot`　`Business intelligence`　`AI agents`
+`Systems architecture`　`Business intelligence`　`Multi-agent systems`
 
-**The first client meeting · Two reports, two different answers**
+**One metric · A change in business rules**
 
-> The dashboard and the source report disagree. Trace both numbers back to their definitions. Check the arithmetic and find out where the results diverge.
+> Finance has changed how we recognize revenue. Trace the decision back to the approved policy. Find every model, query and dashboard it affects.
 >
-> *Bring me only the questions that need a human decision.*
+> *Show me how we’ll know the new numbers are right.*
 
 <sub>Illustrative project brief · Business intelligence</sub>
 
-How much of a project can one engineer lead with a team of AI agents?
+How do you preserve the reasoning behind a dashboard as teams, tools and business rules change?
 
-I built **Project Atlas** around a shared Git repository. Agents working on requirements, data engineering and quality assurance use the same set of linked records. Each metric points back to its source, the assumptions behind it and the decisions still open.
+I designed **Project Atlas** around a shared, versioned knowledge base in Git. Stable IDs link source evidence and business decisions to metric definitions, data models, dashboards and acceptance tests.
 
-In the first pilot, one agent catalogued the evidence. Another picked up the work through Git, checked the figures and narrowed 16 open questions to **two topics for the first client meeting**. The team kept the rest for investigation.
+Specialist agents use those links to coordinate work across analysis, engineering and independent review. Reusable workflows guide each task, while MCP connects agents to enterprise knowledge and past projects. Human owners resolve ambiguous requirements and approve changes to scope and business rules.
 
-**The experiment** · Change one metric definition. Can the agents find every affected query, dashboard and test?
+**The principle** · Every number on a dashboard should have a traceable origin, a clear definition and an independent way to verify it.
 
 <br clear="all">
 
