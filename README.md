@@ -68,25 +68,25 @@ I'm exploring **Reachy** as a physical interface for Digital Self, bringing long
 
 ### 03　Project Atlas · AI-Native Enterprise Implementation
 
-`Active pilot`　`Business intelligence`　`AI agents`　`Git`
+`Active pilot`　`Business intelligence`　`AI agents`
 
-*When two reports disagree, what can we verify ourselves, and what do we need to ask the client?*
+**The first client meeting · Two reports, two different answers**
 
-I built **Project Atlas** to coordinate AI agents across a BI project. Git gives them a shared memory. Each requirement, business rule and metric has a stable ID, so the next agent can trace a decision back to its source and see what’s still open.
+> The dashboard and the source report disagree. Trace both numbers back to their definitions. Check the arithmetic and find out where the results diverge.
+>
+> *Bring me only the questions that need a human decision.*
 
-In the first pilot, one agent organized the source material and flagged discrepancies. A second agent picked up the work from Git, recalculated the figures and narrowed **16 open questions to two topics for the first client meeting**. The remaining questions stayed on the team’s list for investigation.
+<sub>Illustrative project brief · Business intelligence</sub>
 
-```mermaid
-flowchart TD
-    A[Source documents] --> B[Requirements and metrics in Git]
-    B --> C{What needs clarification?}
-    C -->|Data discrepancy| D[Check calculations and source data]
-    C -->|Business decision| E[Confirm with the client]
-    D --> F[Record evidence and decisions in Git]
-    E --> F
-```
+How much of a project can one engineer lead with a team of AI agents?
 
-**The next test** · Change one metric definition and trace its impact through the data model, dashboard and acceptance tests.
+I built **Project Atlas** around a shared Git repository. Agents working on requirements, data engineering and quality assurance use the same set of linked records. Each metric points back to its source, the assumptions behind it and the decisions still open.
+
+In the first pilot, one agent catalogued the evidence. Another picked up the work through Git, checked the figures and narrowed 16 open questions to **two topics for the first client meeting**. The team kept the rest for investigation.
+
+**The experiment** · Change one metric definition. Can the agents find every affected query, dashboard and test?
+
+<br clear="all">
 
 ## Tools
 
