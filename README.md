@@ -66,24 +66,27 @@ I'm exploring **Reachy** as a physical interface for Digital Self, bringing long
 
 ---
 
-### 03　AI-Native Enterprise Implementation
+### 03　Project Atlas · AI-Native Enterprise Implementation
 
-`Exploration`　`Business intelligence`　`AI agents`
+`Active pilot`　`Business intelligence`　`AI agents`　`Git`
 
-When finance changes the definition of revenue, which dashboards need to change with it?
+*When two reports disagree, what can we verify ourselves, and what do we need to ask the client?*
 
-I’m exploring how agents can trace a requirement through a Git repository, identify the affected queries and test the results against an independent report. The goal is to make the next change easier to explain and verify.
+I built **Project Atlas** to coordinate AI agents across a BI project. Git gives them a shared memory. Each requirement, business rule and metric has a stable ID, so the next agent can trace a decision back to its source and see what’s still open.
+
+In the first pilot, one agent organized the source material and flagged discrepancies. A second agent picked up the work from Git, recalculated the figures and narrowed **16 open questions to two topics for the first client meeting**. The remaining questions stayed on the team’s list for investigation.
 
 ```mermaid
-flowchart LR
-    A[Business question] --> B[Metric definition]
-    B --> C[SQL model]
-    C --> D[Dashboard]
-    E[Reference report] --> F{Reconcile}
-    D --> F
-    F -->|Mismatch| B
-    F -->|Match| G[Review]
+flowchart TD
+    A[Source documents] --> B[Requirements and metrics in Git]
+    B --> C{What needs clarification?}
+    C -->|Data discrepancy| D[Check calculations and source data]
+    C -->|Business decision| E[Confirm with the client]
+    D --> F[Record evidence and decisions in Git]
+    E --> F
 ```
+
+**The next test** · Change one metric definition and trace its impact through the data model, dashboard and acceptance tests.
 
 ## Tools
 
